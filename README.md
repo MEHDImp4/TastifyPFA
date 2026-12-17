@@ -2,6 +2,14 @@
 
 Tastify is a restaurant operations platform with separate customer and back-office web applications. It brings menu, table, order, payment, staff, stock, and analytics workflows together with a Django backend.
 
+## At a glance
+
+| Application area | Purpose |
+| --- | --- |
+| Customer application | Menu and ordering experience |
+| Back office | Tables, staff, stock, payments and analytics |
+| Backend | Shared API, real-time communication and background jobs |
+
 ## Features
 
 - Customer-facing ordering and restaurant experience
@@ -52,3 +60,7 @@ npm run build
 ```
 
 The frontend applications live under `app/frontend/`; the Django project is under `app/backend/`. See `docs/` for user, testing, and demonstration material.
+
+---
+
+[Developer portfolio](https://github.com/MEHDImp4) · [Issues](https://github.com/MEHDImp4/TastifyPFA/issues) · [Actions](https://github.com/MEHDImp4/TastifyPFA/actions)
